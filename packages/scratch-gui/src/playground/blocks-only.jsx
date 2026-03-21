@@ -23,6 +23,7 @@ const BlocksOnly = props => (
                 media: `static/blocks-media/`
             }}
         />
+        <VMExtensionButton className={styles.extensionButton} />
         <VMControls className={styles.controls} />
     </GUI>
 );
