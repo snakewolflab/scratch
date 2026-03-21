@@ -7,21 +7,13 @@ import Blocks from '../containers/blocks.jsx';
 import GUI from '../containers/gui.jsx';
 import HashParserHOC from '../lib/hash-parser-hoc.jsx';
 import AppStateHOC from '../lib/app-state-hoc.jsx';
-import ExtensionButton from '../components/extension-button/extension-button.jsx'; // 追加
-import {openExtensionLibrary} from '../reducers/modals'; // 追加
 
 import styles from './blocks-only.css';
 
 const mapStateToProps = state => ({vm: state.scratchGui.vm});
 
-// 追加
-const mapDispatchToProps = dispatch => ({
-    onExtensionButtonClick: () => dispatch(openExtensionLibrary())
-});
-
 const VMBlocks = connect(mapStateToProps)(Blocks);
 const VMControls = connect(mapStateToProps)(Controls);
-const VMExtensionButton = connect(null, mapDispatchToProps)(ExtensionButton); // 追加
 
 const BlocksOnly = props => (
     <GUI {...props}>
@@ -32,7 +24,6 @@ const BlocksOnly = props => (
             }}
         />
         <VMControls className={styles.controls} />
-        <VMExtensionButton /> {/* 追加 */}
     </GUI>
 );
 
