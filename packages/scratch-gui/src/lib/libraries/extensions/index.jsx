@@ -68,6 +68,7 @@ export default [
                 id="gui.extension.music.description"
             />
         ),
+        tag: 'common',
         featured: true
     },
     {
@@ -88,6 +89,7 @@ export default [
                 id="gui.extension.pen.description"
             />
         ),
+        tag: 'common',
         featured: true
     },
     {
@@ -108,6 +110,7 @@ export default [
                 id="gui.extension.videosensing.description"
             />
         ),
+        tag: 'common',
         featured: true
     },
     {
@@ -128,6 +131,7 @@ export default [
                 id="gui.extension.faceSensing.description"
             />
         ),
+        tag: 'common',
         featured: true
     },
     {
@@ -149,6 +153,7 @@ export default [
                 id="gui.extension.text2speech.description"
             />
         ),
+        tag: 'common',
         featured: true,
         internetConnectionRequired: true
     },
@@ -171,6 +176,7 @@ export default [
                 id="gui.extension.translate.description"
             />
         ),
+        tag: 'common',
         featured: true,
         internetConnectionRequired: true
     },
@@ -187,6 +193,7 @@ export default [
                 id="gui.extension.makeymakey.description"
             />
         ),
+        tag: 'common',
         featured: true
     },
     {
@@ -202,6 +209,7 @@ export default [
                 id="gui.extension.microbit.description"
             />
         ),
+        tag: 'common',
         featured: true,
         disabled: false,
         bluetoothRequired: true,
@@ -246,6 +254,7 @@ export default [
                 id="gui.extension.gdxfor.description"
             />
         ),
+        tag: 'common',
         featured: true,
         disabled: false,
         bluetoothRequired: true,
@@ -290,6 +299,7 @@ export default [
                 id="gui.extension.ev3.description"
             />
         ),
+        tag: 'common',
         featured: true,
         disabled: false,
         bluetoothRequired: true,
@@ -334,6 +344,7 @@ export default [
                 id="gui.extension.boost.description"
             />
         ),
+        tag: 'common',
         featured: true,
         disabled: false,
         bluetoothRequired: true,
@@ -380,6 +391,7 @@ export default [
                 id="gui.extension.wedo2.description"
             />
         ),
+        tag: 'common',
         featured: true,
         disabled: false,
         bluetoothRequired: true,
